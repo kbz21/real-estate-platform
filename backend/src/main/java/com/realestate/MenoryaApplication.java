@@ -11,3 +11,4 @@ public class MenoryaApplication {
 	}
 
 }
+// check if the application is running on the correct port
